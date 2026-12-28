@@ -230,3 +230,7 @@ C_{21c} > t_0. \qquad \square
 $$
 
 Note on candidate generation vs. certification: `generate_c21c_cert.py` uses numerical Newton iteration solely to propose candidate rational parameters `(t0, x0, y0, r)`. The proof of $C_{21c} > t_0$ depends strictly on the certified verification of those exact rationals by `verify_c21c_arb.py` and `verify_c21c_intiv.py`.
+
+## Original reference
+
+- D. J. Raymond, *The exact de Bruijn–Newman constant of the Davenport–Heilbronn function* (2026). [DOI: 10.5281/zenodo.24765246](https://doi.org/10.5281/zenodo.24765246). Original two-sided enclosure in the heat normalisation used here.

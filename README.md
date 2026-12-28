@@ -16,3 +16,7 @@ $$C_{21c} > \frac{23060736189645460986065950748553502759791843677015963384589123
 uv run --with python-flint python3 -O verify_c21c_arb.py
 python3 -O verify_c21c_intiv.py
 ```
+
+## Original reference
+
+- D. J. Raymond, *The exact de Bruijn–Newman constant of the Davenport–Heilbronn function* (2026). [DOI: 10.5281/zenodo.24765246](https://doi.org/10.5281/zenodo.24765246). Original two-sided enclosure in the heat normalisation used here.
